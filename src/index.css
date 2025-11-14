@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&display=swap');
+/*navbar style*/
+body{
+    margin: 0;
+}
+.navBar{
+    margin: 8px;
+    background-color: #1F1F77;
+    display: flex;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 99%;
+    top: 0; 
+}
+.navList{
+    list-style: none;
+    display: flex;
+    margin-right: 40px;
+}
+.navList .li{
+    text-decoration: none;
+    margin-left:40px;
+    color: rgb(255, 255, 255);
+    font-family: 'League Spartan', sans-serif;
+    transition: 0.8s;
+    cursor: pointer;
+}
+.navList .li:hover{
+    color: #2121FF;
+    transition: 0.8s;
+}
+.logo{
+    color: rgb(255, 255, 255);
+    font-family: 'League Spartan', sans-serif;
+    margin-right: auto;
+    margin-left: 20px;
+}
+/*Accueil*/
+.Accueil {
+    text-align: center;
+    font-family: 'League Spartan', sans-serif;
+    margin-top: 180px;
+}
+.Accueil li{
+    text-decoration: none;
+    color: white;
+}
+.Accueil button{
+    background-color:#1F1F77 ;
+    border: none;
+    padding: 10px 50px;
+    border-radius: 8px;
+    font-size: 20px;
+    margin-top: 20px;
+     transition: 0.5s;
+}
+.Accueil button:hover{
+    padding: 10px 30px;
+    transition: 0.5s;
+}
+.Accueil h1{
+font-size: 60px;
+}
+.Accueil p{
+ font-size: larger;
+  margin-top: 20px;
+  color: #1F1F77 ;
+}
+.Accueil span{
+    color: #2121FF ;
+}
+.nopartenariat{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.nopartenariat img{
+ height: 3rem;
+ margin-bottom: 100px;
+}
+.ourpartners{
+    margin-top: 100px;
+}
+.footer p{
+ background-color: #1F1F77;
+ margin: 0px;
+ padding: 20px;
+ text-align: center;
+ color: white;
+ bottom: 0;
+ position: fixed;
+ width: 100%;
+}
+.quizbutton{
+    text-decoration: none;
+    color: white;
+}
+.li{
+    color: white;
+    text-decoration: none;
+}
